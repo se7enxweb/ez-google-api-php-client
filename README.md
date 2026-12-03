@@ -49,3 +49,5 @@ $service->setPeriod(PERIODAFTERBEFORE, PERIODBEFORE);
 $service->setParameter("max-results", 1000);
 $service->getResults();
 ```
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.

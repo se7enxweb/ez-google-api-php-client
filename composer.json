@@ -1,7 +1,7 @@
 {
     "name": "google/apiclient",
-    "type": "library",
-    "description": "Client library for Google APIs",
+    "type": "exponential-extension",
+    "description": "Client library for Google APIs Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
     "keywords": ["google"],
     "homepage": "http://developers.google.com/api-client-library/php",
     "license": "Apache-2.0",
@@ -27,6 +27,7 @@
         ]
     },
     "extra": {
+        "exponential": { "status": "community" },
         "branch-alias": {
             "dev-master": "2.x-dev"
         }
