@@ -42,10 +42,7 @@ class Emitter implements EmitterInterface
 
     public function once($eventName, callable $listener, $priority = 0)
     {
-        $onceListener = function (
-            EventInterface $event,
-            $eventName
-        ) use (&$onceListener, $eventName, $listener, $priority) {
+        $onceListener = function (EventInterface $event) use (&$onceListener, $eventName, $listener, $priority) {
             $this->removeListener($eventName, $onceListener);
             $listener($event, $eventName, $this);
         };
