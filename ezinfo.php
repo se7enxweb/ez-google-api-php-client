@@ -11,7 +11,7 @@ class ezgoogleapiphpclientInfo
     public static function info()
     {
         return array( 'Name' => "ez-google-api-php-client",
-                      'Version' => "1.1.3",
+                      'Version' => "1.1.4",
                       'Official status' => "Community Project",
                       'Copyright' => "Copyright (C) lendormi; Copyright (C) 2026 7x",
                       'License' => "see the LICENSE file",
